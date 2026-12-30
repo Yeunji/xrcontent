@@ -1,0 +1,14 @@
+# Unreal이 다시 만드는 폴더
+Binaries/
+Build/
+Build_iPhone/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# 개인 컴퓨터 설정
+.mcp.json
+.DS_Store
+.vscode/
+*.xcworkspace
+*.xcodeproj
